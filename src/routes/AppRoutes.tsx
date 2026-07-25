@@ -8,6 +8,7 @@ import { ClientesPage } from "../pages/ClientesPage";
 import { Layout } from "../components/Layout";
 import { AlterarSenhaObrigatoriaPage } from "../pages/AlterarSenhaObrigatoriaPage";
 import { UsuariosPage } from "../pages/UsuarioPage";
+import { ClientesFormPage } from "../pages/ClientesFormPage";
 
 export const AppRoutes = () => {
   return (
@@ -26,6 +27,7 @@ export const AppRoutes = () => {
           <Route path="/dashboard" element={<DashboardPage />} />
           <Route path="/clientes" element={<ClientesPage />} />
           <Route path="/usuarios" element={<UsuariosPage />} />
+          <Route path="/clientes/novo" element={<ClientesFormPage />} />
         </Route>
       </Route>
 

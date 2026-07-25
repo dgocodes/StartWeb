@@ -65,6 +65,7 @@ export interface CreateClienteRequest {
   razaoSocial: string;
   nomeFantasia: string;
   cnpj: string;
+  codigoAmazon: string; 
   contatos: CreateContatoRequest[];
 }
 
